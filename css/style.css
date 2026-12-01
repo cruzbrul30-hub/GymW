@@ -1,0 +1,107 @@
+body{
+    background-image: url('../img/fondoo.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+h1{
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-align: center;
+}
+h2{
+    font-size: 1.5em;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.contenedor{
+    text-align: center;
+}
+.btn{
+    padding: 10px 30px;
+    font-size: 1em;
+    background-color: rgb(125, 35, 155);
+    border: none;
+    border-radius: 8px;
+    margin: 16px 0;
+    cursor: pointer;
+    
+}
+.btn:hover{
+    background-color: rgb(154, 24, 123);
+    
+}
+.collage img{
+    display: block;
+    margin: 30px auto;
+    max-width: 70%;
+    border-radius: 0;
+    box-shadow: 7px 13px 37px #000;
+}
+.contacto{
+    text-align:left;
+}
+.imagen img{
+    display: block;
+    margin: 30px auto;
+    max-width: 70%;
+    border-radius: 0;
+    box-shadow: 7px 13px 37px #000;
+}
+.entrenadores{
+    display: flex;
+    justify-content: center;
+    gap:20px
+}
+.entrenadores img{
+    width: 200px;
+    height: auto;
+}
+
+/*formulario*/
+.form-registro{
+    width: 400px;
+    background: #24303c;
+    padding: 45px;
+    margin:auto;
+    margin-top: 100px;
+    border-radius: 4px;
+    box-shadow: 7px 13px 37px #000;
+}
+textarea{
+    width: 100%;
+    height: 50px;
+    resize: vertical;
+}
+.datosPrincipales{
+    width: 100%;
+    background-color: rgb(15, 60, 108);
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    border: 1px solid #1f0553;
+    color:azure
+}
+.form-registro a:hover{
+    text-align: underline;
+}
+.form-registro .boton{
+    width: 100%;
+    background-color: rgb(125, 35, 155);
+    border:none;
+    border-radius: 8px;
+    padding: 12px;
+    color:azure;
+    margin: 16px 0;
+    font-size: 16px;
+}
+.form-registro .boton:hover{
+    background-color: rgb(154, 24, 123);
+    cursor: pointer;
+}

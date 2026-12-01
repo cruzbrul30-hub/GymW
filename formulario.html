@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="form-registro">
+        <h2>Registra tus datos</h2>
+        <div>
+            <label for="nombres">Nombre:</label>
+            <input class="datosPrincipales" type="text" name="nombres" id="nombres" placeholder="Ingresa tu nombre"/>
+        </div>
+        <div>
+            <label for="apellidos">Apellido:</label>
+            <input class="datosPrincipales" type="text" name="apellidos" id="apellidos" placeholder="Ingresa tu apellido"/>
+        </div>
+        <div>
+            <label for="edad">Edad:</label>
+            <input class="datosPrincipales" type="number" name="edad" id="edad" placeholder="Ingresa tu edad"/>
+        </div>
+        <div>
+            <label for="domicilio">Domicilio:</label>
+            <textarea class="datosPrincipales" name="domicilio" id="domicilio" rows="6" cols="50" placeholder="Escribe tu direccion"></textarea>
+        </div>  
+        <div>
+            <label for="numeroTelefono">Telefono:</label>
+            <input class="datosPrincipales" type="numeroTelefono" name="numeroTelefono" id="numeroTelefono" placeholder="Ingresa tu numero de telefono"/>
+        </div> 
+        <div>
+            <label for="correo">Correo electronico:</label>
+            <input class="datosPrincipales" type="email" name="correo" id="correo" placeholder="Ingresa tu correo electronico"/>
+        </div>
+        <div>
+            <label for="contactoEmergencia">Contacto de emergencia:</label>
+            <input class="datosPrincipales" type="contactoEmergencia" name="contactoEmergencia" id="contactoEmergencia" placeholder="Ingresa un contacto de emergencia"/>
+        </div>
+    <input class="boton" type="submit" value="Enviar">   
+    <p id="mensaje"></p>     
+    </section>
+<script src="js/main.js"></script>
+</body>
+</html>
